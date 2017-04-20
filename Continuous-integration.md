@@ -10,4 +10,5 @@ After adding this, Travis was able to locate the gradlew file and build the proj
 
 ## Result:
 http://imgur.com/a/avy9P
+
 [Issue #4](https://github.com/biharygergo/outlay/issues/5)
