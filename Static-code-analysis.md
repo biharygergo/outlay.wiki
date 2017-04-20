@@ -1,5 +1,7 @@
 # Static code analysis
 ## With Lint
+### Usage
+Easy to use, included in Android Studio.
 ### Problems found
 1. Old libaries version number in gradle
 2. Using deprecated resources
@@ -23,6 +25,9 @@
 [Issue #6](https://github.com/biharygergo/outlay/issues/6)
 
 ## With SonarQube
+### Usage
+Downloaded SonarQube.
+Added SonarQube plugin to Gradle.
 ### Problems found
 1. Method parameters reused in method's body
 2. Code did not comply with conventions (Java)
