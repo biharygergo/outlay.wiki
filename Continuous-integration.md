@@ -10,3 +10,4 @@ After adding this, Travis was able to locate the gradlew file and build the proj
 
 ## Result:
 http://imgur.com/a/avy9P
+Issue: #4
