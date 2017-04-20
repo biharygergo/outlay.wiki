@@ -45,3 +45,6 @@
 2. Code did not comply with conventions (Java)
 3. Duplicated code blocks
 ### Problems solved
+1. 2978b100d6e12300f4c09175ab3f632d0f3afab7
+2. fc687eb022100309631fd991c39e92593cc2b821
+3. 51ef4c8501f29fb3fb07e642cd789b75cfb76e97
