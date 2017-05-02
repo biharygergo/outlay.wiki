@@ -1,8 +1,38 @@
 # UI Testing with Espresso
 
 ## Adding Espresso to the project 
+### Test directory
+Espresso test must be placed in `app/src/androidTest/java` folder. This is the default location for instrumentation tests.
+### Support library
+You'll also need to make sure you have the `Android Support Repository` version 15+ installed.
+### Dependecies
+The build.gradle file of the module **app** has to be changed according to the below pattern.
 
+    // build.gradle
+    ...
+    android {
+        ...
+        defaultConfig {
+            ...
+            testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
+        }
+    }
 
+    dependencies {
+        ...
+        androidTestCompile('com.android.support.test.espresso:espresso-core:2.2') {
+            // Necessary if your app targets Marshmallow (since Espresso
+            // hasn't moved to Marshmallow yet)
+            exclude group: 'com.android.support', module: 'support-annotations'
+        }
+        androidTestCompile('com.android.support.test:runner:0.3') {
+            // Necessary if your app targets Marshmallow (since the test runner
+            // hasn't moved to Marshmallow yet)
+            exclude group: 'com.android.support', module: 'support-annotations'
+       }
+    }
+### Run test
+After the project has a proper instrumentation test it can be run via the `./gradlew connectedAndroidTest` command.
 ## Tests
 ### Login screen
 #### Input validation
