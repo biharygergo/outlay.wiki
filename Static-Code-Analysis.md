@@ -1,4 +1,3 @@
-# Static code analysis
 ## With Lint
 ### Usage
 Easy to use, included in Android Studio.
