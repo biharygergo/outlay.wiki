@@ -2,7 +2,7 @@
 
 ## Integration
 To be able to use JaCoCo for code coverage test, we only had to put this line into the Gradle file:
-    testCoverageEnabled = true
+`testCoverageEnabled = true`
 
 Then we just opened the terminal, and run this command:
     gradlew createDebugCoverageReport
