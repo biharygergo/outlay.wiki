@@ -43,7 +43,7 @@ Another test ensures that we only let those users inside who have previously reg
 #### Signing in and signing out
 The tests verify that Firebase login works for a normal as well as a guest user. 
 
-![](https://github.com/biharygergo/outlay/blob/tests/images/Screen%20Shot%202017-05-04%20at%2022.16.50.png?raw=true)
+![](https://raw.githubusercontent.com/biharygergo/outlay/d3e9475aaa6a2e2ee6f3ea37e1185f472b185d27/images/Screen%20Shot%202017-05-04%20at%2022.16.50.png)
 ### Main screen
 #### Navigation
 We test whether the drawer shows up and working when the user presses the back button.
@@ -54,4 +54,4 @@ The number pad is an integral part of the application, so a test makes sure that
 #### Categories
 The user can add and edit categories, so we made a few tests that ensure that this functionality is available.
 
-![](https://github.com/biharygergo/outlay/blob/tests/images/Screen%20Shot%202017-05-04%20at%2022.12.31.png?raw=true)
+![](https://raw.githubusercontent.com/biharygergo/outlay/d3e9475aaa6a2e2ee6f3ea37e1185f472b185d27/images/Screen%20Shot%202017-05-04%20at%2022.12.31.png)
