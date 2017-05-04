@@ -38,6 +38,8 @@ After the project has a proper instrumentation test it can be run via the `./gra
 ## Tests
 ### Login screen
 #### Input validation
-We created a few tests that check if error fields show up on invalid email/password entries. 
+We created a few tests that check if error fields show up on invalid email/password entries. We tested the Login and Register screens as well to make sure everything works as expected.
 #### Don't let invalid accounts inside
 Another test ensures that we only let those users inside who have previously registered inside the application.
+#### Signing in and signing out
+The tests verify that Firebase login works for a normal as well as a guest user. 
