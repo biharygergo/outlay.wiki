@@ -43,3 +43,14 @@ We created a few tests that check if error fields show up on invalid email/passw
 Another test ensures that we only let those users inside who have previously registered inside the application.
 #### Signing in and signing out
 The tests verify that Firebase login works for a normal as well as a guest user. 
+
+### Main screen
+#### Navigation
+We test whether the drawer shows up and working when the user presses the back button.
+
+Other tests make sure all tabs work properly in the ViewPager. 
+#### Number pad
+The number pad is an integral part of the application, so a test makes sure that it is working properly and the typed digits show up. 
+#### Categories
+The user can add and edit categories, so we made a few tests that ensure that this functionality is available.
+
