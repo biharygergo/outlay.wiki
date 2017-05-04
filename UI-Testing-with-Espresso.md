@@ -1,4 +1,3 @@
-# UI Testing with Espresso
 
 ## Adding Espresso to the project 
 ### Test directory
